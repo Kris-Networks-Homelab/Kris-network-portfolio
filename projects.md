@@ -84,6 +84,16 @@ R2 advertises the LAN into OSPF while keeping the LAN interface passive, so no O
 - R1 provides the path toward the upstream gateway; R2 learns the default route through OSPF.
 - The design provides a practical platform for routing-table checks, adjacency verification, reachability testing, controlled fault isolation, and infrastructure documentation.
 
+## BGP and IPsec — University Lab
+
+A simulated multi-site network used to practise BGP route exchange and site-to-site IPsec VPN configuration. The work included inspecting BGP neighbor state and learned routes, checking IKE and IPsec security associations, and using packet counters and connectivity tests to investigate tunnel operation.
+
+This was an academic lab, not a production deployment. Detailed configurations and independently reproducible test evidence are reserved for future standalone lab case studies.
+
+## Linux — Raspberry Pi
+
+Headless Raspberry Pi administration using SSH, operating-system identification and command-line networking checks. Further Linux administration and network automation exercises will be documented as they are completed.
+
 ## CareShield AI — ICT Capstone Project
 
 CareShield AI was a team proof of concept for converting voice or text input into structured case notes for aged-care and NDIS work. My contribution focused on requirements analysis, planning, documentation, team coordination, and communicating the proposed system clearly.

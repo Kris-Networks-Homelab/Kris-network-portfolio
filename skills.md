@@ -30,6 +30,12 @@ These skills reflect university study, CCNA preparation, physical homelab work, 
 - Wireless networking fundamentals
 - Wireless LAN Controller and lightweight access point concepts
 
+## Additional Academic Lab Experience
+
+- BGP neighbor and routing-table verification
+- Site-to-site IPsec configuration and security association inspection
+- Raspberry Pi remote access using SSH
+
 ## Troubleshooting
 
 - Structured fault isolation: identify symptoms, narrow scope, test, correct, and verify

@@ -9,7 +9,7 @@
 
 
 /* Main page background */
-.body {
+body {
   background-color: #eef3f8;
 }
 
@@ -95,3 +95,10 @@
   border: 1px solid #ddd;
 }
 
+
+.page-nav a:focus-visible { outline: 3px solid #1f4f7a; outline-offset: 3px; }
+@media (max-width: 600px) {
+  #main_content.inner { box-sizing: border-box; width: 100%; margin: 16px auto; }
+  .project-image { height: auto; }
+  .page-nav { padding: 8px; }
+}

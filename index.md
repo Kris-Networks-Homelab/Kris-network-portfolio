@@ -32,6 +32,14 @@ My trade background brings an established approach to fault-finding: understand 
 - **Current technical focus:** Cisco IOS, IPv4 addressing and subnetting, routing and switching, network services, Linux networking, and repeatable verification workflows.
 
 
+## Featured Technical Work
+
+- **Multi-area OSPF:** physical Cisco routing, addressing and area design.
+- **BGP and site-to-site IPsec:** university lab experience with route exchange and encrypted connectivity, using simulated Cisco equipment.
+- **Linux:** Raspberry Pi remote administration and command-line practice.
+
+[Explore technical projects](projects)
+
 ## Explore the Portfolio
 
 
